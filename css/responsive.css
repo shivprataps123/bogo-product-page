@@ -1,0 +1,77 @@
+/* Mobile First Approach - Base styles are already mobile friendly */
+
+/* Tablet */
+@media (min-width: 768px) {
+    .container {
+        max-width: 500px;
+        margin: 20px auto;
+        padding: 30px;
+    }
+    
+    .tier {
+        padding: 15px;
+    }
+    
+    .price {
+        font-size: 14px;
+    }
+    
+    .add-to-cart-btn {
+        padding: 12px;
+    }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+    .container {
+        max-width: 450px;
+    }
+    
+    .color-options {
+        gap: 20px;
+    }
+    
+    .color-option {
+        padding: 10px 15px;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 375px) {
+    .container {
+        padding: 15px;
+        margin: 10px;
+    }
+    
+    .tier-header {
+        flex-direction: column;
+        gap: 5px;
+        align-items: flex-start;
+    }
+    
+    .color-options {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .color-option {
+        justify-content: center;
+    }
+}
+
+/* Landscape Orientation */
+@media (max-height: 500px) and (orientation: landscape) {
+    .container {
+        margin: 10px auto;
+        padding: 15px;
+    }
+    
+    .pricing-tiers {
+        margin-bottom: 15px;
+    }
+    
+    .delivery-info {
+        margin-bottom: 15px;
+        padding: 10px;
+    }
+}

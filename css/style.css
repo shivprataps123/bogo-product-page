@@ -1,0 +1,292 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    position: relative;
+}
+
+.left-border,
+.right-border {
+    display: inline-block;
+    width: 120px;
+    height: 1px;
+    background-color: #C8C8C8;
+}
+
+.deal-title {
+    color: #FF6B82;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Pricing Tiers */
+.pricing-tiers {
+    margin-bottom: 25px;
+}
+
+.tier {
+    border: 1.5px solid #C8C8C8;
+    padding: 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tier.active {
+    border-color: #FF6B82;
+    background-color: #fbedf075;
+}
+
+.tier-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tier-details {
+    width: 100%;
+}
+
+.tier-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.discount {
+    background-color: #FF6B82;
+    color: white;
+    padding: 2px 5px;
+    font-size: 12px;
+}
+
+.price {
+    font-size: 14px;
+    font-weight: medium;
+    color: #000000;
+}
+
+.tier-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.standard-price {
+    font-size: 12px;
+    color: black;
+}
+
+.savings {
+    font-size: 10px;
+    color: #7f8c8d;
+    text-decoration: line-through;
+}
+
+/* Tier Options - Hidden by default */
+.tier-options {
+    display: none;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e0e0e0;
+}
+
+.tier.active .tier-options {
+    display: flex;
+    gap: 10px;
+    animation: fadeIn 0.3s ease;
+}
+
+.option-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.option-group label {
+    font-size: 12px;
+    color: #7f8c8d;
+    font-weight: bold;
+}
+
+.size-dropdown, .color-dropdown {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 12px;
+    background: white;
+    cursor: pointer;
+    color: #333;
+}
+
+.size-dropdown:focus, .color-dropdown:focus {
+    outline: none;
+    border-color: #FF6B82;
+}
+
+/* Delivery Summary */
+.delivery-summary {
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.free-delivery {
+    color: #FF6B82;
+    font-size: 16px;
+}
+
+.total-price {
+    font-size: 14px;
+    color: #000000;
+    font-weight: bold;
+}
+
+/* Add to Cart Button */
+.add-to-cart-btn {
+    width: 100%;
+    background-color: #FF6B82;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 14px;
+    font-weight: medium;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #e55a6e;
+}
+
+.btn-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.btn-content img {
+    width: 16px;
+    height: 16px;
+    filter: brightness(0) invert(1);
+}
+
+/* Footer */
+.footer {
+    text-align: end;
+    margin-top: 2px;
+    color: #7f8c8d;
+    font-size: 12px;
+    display: flex;
+    justify-content: flex-end;
+    font-style: italic;
+    color: #00000066;
+}
+
+.footer span {
+    margin-right: 2px;
+}
+
+/* Form Control Spacing */
+.form-control + .form-control {
+    margin-top: 1em;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .container {
+        padding: 15px;
+        margin: 10px;
+    }
+    
+    .header-content {
+        gap: 10px;
+    }
+    
+    .left-border,
+    .right-border {
+        width: 80px;
+    }
+    
+    .deal-title {
+        font-size: 18px;
+    }
+    
+    .tier-options {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .delivery-summary {
+        flex-direction: column;
+        gap: 5px;
+        align-items: flex-start;
+    }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 375px) {
+    .tier-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    
+    .tier-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .tier-body {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 3px;
+    }
+}

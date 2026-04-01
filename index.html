@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOGO Deal - Pumper</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <span class="left-border"></span>
+                <h1 class="deal-title">YAY! It's BOGO</h1>
+                <span class="right-border"></span>
+            </div>
+        </header>
+
+        <main class="product-section">
+            <!-- Pricing Tiers -->
+            <div class="pricing-tiers">
+                <div class="tier" data-units="1">
+                    <div class="tier-content">
+                        <div style="display: flex; gap: 5px;">
+                            <input type="radio" name="pricing" id="tier1" value="1" />
+                            <span style="white-space: nowrap; font-size: 14px; font-weight: bold;">1 Unit</span>
+                        </div>
+                        <div class="tier-details">
+                            <div class="tier-header">
+                                <span class="discount">10% off</span>
+                                <span class="price">$10.00 USD</span>
+                            </div>
+                            <div class="tier-body">
+                                <div class="standard-price">Standard Price</div>
+                                <div class="savings">
+                                    $24.00 USD
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Dropdowns for active tier -->
+                    <div class="tier-options">
+                        <div class="option-group">
+                            <label>Size</label>
+                            <select class="size-dropdown">
+                                <option value="standard">Standard</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>Color</label>
+                            <select class="color-dropdown">
+                                <option value="black">Black</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tier active" data-units="2">
+                    <div class="tier-content">
+                        
+                        <div style="display: flex; gap: 5px;">
+                             <input type="radio" name="pricing" id="tier2" value="2" checked />
+                            <span style="white-space: nowrap; font-size: 14px; font-weight: bold;">2 Unit</span>
+                        </div>
+                        <div class="tier-details">
+                            <div class="tier-header">
+                                <span class="discount">20% off</span>
+                                <span class="price">$18.00 USD</span>
+                            </div>
+                            <div class="tier-body">
+                                <div class="standard-price">Standard Price</div>
+                                <div class="savings">
+                                    $24.00 USD
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Dropdowns for active tier -->
+                    <div class="tier-options">
+                        <div class="option-group">
+                            <label>Size</label>
+                            <select class="size-dropdown">
+                                <option value="standard">Standard</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>Color</label>
+                            <select class="color-dropdown">
+                                <option value="black">Black</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tier" data-units="3">
+                    <div class="tier-content">
+                        
+                        
+                        <div style="display: flex; gap: 5px;">
+                             <input type="radio" name="pricing" id="tier3" value="3" />
+                            <span style="white-space: nowrap; font-size: 14px; font-weight: bold;">3 Unit</span>
+                        </div>
+                        <div class="tier-details">
+                            <div class="tier-header">
+                                <span class="discount">30% off</span>
+                                <span class="price">$24.00 USD</span>
+                            </div>
+                            <div class="tier-body">
+                                <div class="standard-price">Standard Price</div>
+                                <div class="savings">
+                                    $24.00 USD
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Dropdowns for active tier -->
+                    <div class="tier-options">
+                        <div class="option-group">
+                            <label>Size</label>
+                            <select class="size-dropdown">
+                                <option value="standard">Standard</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>Color</label>
+                            <select class="color-dropdown">
+                                <option value="black">Black</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="delivery-summary">
+                    <span class="free-delivery">Free Delivery</span>
+                    <span>
+                        Total: <span class="total-price">$18.00 USD</span>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Add to Cart -->
+            <button class="add-to-cart-btn" id="addToCart">
+                <div class="btn-content">
+                    <img src="./images/plus.png" alt="Add to Cart">
+                    <span>Add to Cart</span>
+                </div>
+            </button>
+        </main>
+
+        <footer class="footer">
+            <span>@</span>
+            <p>Powered by Pumper</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
